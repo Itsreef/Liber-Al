@@ -1,0 +1,14 @@
+{
+  "name": "Liber AL — Chapter I",
+  "short_name": "Liber AL",
+  "description": "Memorize all 66 verses of Liber AL vel Legis Chapter I in 13 weeks",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0d2a",
+  "theme_color": "#534AB7",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
